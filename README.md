@@ -3,8 +3,7 @@
 Volterra neural networks (VNNs) replace the usual convolution followed by a fixed activation with
 Volterra filters: each layer adds learned products of pairs of convolutions to its linear part, so the
 nonlinearity itself is learned from the data. This repository trains a two-stream VNN for RGB and
-optical flow with 11.5M parameters on UCF-101 **from scratch**, without pretraining on
-ImageNet or Kinetics.
+optical flow on UCF-101 **from scratch**, without pretraining on ImageNet or Kinetics.
 
 ## Results
 
