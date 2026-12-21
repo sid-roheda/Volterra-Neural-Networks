@@ -112,7 +112,7 @@ This recalibrates BatchNorm as the training run does, then reports the accuracy 
 
 | Optical flow | Split | Top-1, 5 clips | Download |
 |---|---|---|---|
-| TV-L1 | 1 | 87.8 | TBD |
+| TV-L1 | 1 | 87.8 | [Google Drive](https://drive.google.com/file/d/1bt1ZHq1vn4KZBYX3UocUzsprD85rFpHV/view) |
 
 To test a downloaded file:
 
