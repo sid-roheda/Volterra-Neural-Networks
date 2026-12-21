@@ -111,9 +111,9 @@ This recalibrates BatchNorm as the training run does, then reports the accuracy 
 
 | Optical flow | Split | Top-1, 5 clips | Download |
 |---|---|---|---|
-| TV-L1 | 1 | 87.8 | [Google Drive](https://drive.google.com/file/d/1bt1ZHq1vn4KZBYX3UocUzsprD85rFpHV/view) |
+| TV-L1 | 1 | 87.8 | [vnn_tvl1_split01.pt](vnn_tvl1_split01.pt) |
 
-To test a downloaded file:
+The weights are in this repository. To test them:
 
 ```bash
 python train.py --data-root data/UCF101 --tvl1 data/ucf101_tvl1 --eval-only vnn_tvl1_split01.pt

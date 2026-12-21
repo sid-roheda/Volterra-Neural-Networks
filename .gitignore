@@ -3,4 +3,5 @@ __pycache__/
 data/
 runs/
 *.pt
+!vnn_tvl1_split01.pt
 *.partial
