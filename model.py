@@ -1,4 +1,4 @@
-"""VNN: a two-stream Volterra neural network for action recognition (11,510,027 parameters).
+"""VNN: a two-stream Volterra neural network for action recognition.
 
 RGB (3 channels) and optical flow (2 channels) clips of 16 x 112 x 112 each pass through their own
 stream: four Volterra layers, then two residual Volterra layers (Q = 2). The 192 joined channels pass
@@ -6,8 +6,7 @@ through two residual Volterra layers that both streams share, one 1x3x3 and one 
 1x1x1 Volterra fusion layer. A Volterra classifier head (classifierhead.py) gives the class scores.
 
 For training, each stream also has a small classifier of its own, under `aux`. These add a loss per
-stream and report each stream's accuracy. They are not part of the model's 11.5M parameters, and
-VNN(stream_losses=False) leaves them out.
+stream and report each stream's accuracy. 
 """
 import torch
 from torch import nn
