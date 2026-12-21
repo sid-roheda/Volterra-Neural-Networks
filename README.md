@@ -11,7 +11,7 @@ UCF-101 split 1, 3,783 test videos, TV-L1 optical flow, one training run (seed 4
 
 | Top-1, 5 clips | Top-1, 1 clip | RGB stream alone | Flow stream alone |
 |---|---|---|---|
-| 87.8 | 85.1 | 71.3 | 82.1 |
+| 87.8 | 85.0 | 71.3 | 82.1 |
 
 These are the official results, and the training and testing commands below reproduce them. The
 single-stream numbers come from a small classifier that each stream has during training only.

@@ -21,7 +21,7 @@ class PointClassifier(PointFusion):
 
 
 class ClassifierHead(nn.Module):
-    """Classify fused features of shape (B, 256, 4, 7, 7) into 101 actions. 670,147 parameters."""
+    """Classify fused features of shape (B, 256, 4, 7, 7) into 101 actions."""
 
     def __init__(self, channels=256, classes=101):
         super().__init__()

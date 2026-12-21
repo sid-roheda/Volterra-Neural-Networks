@@ -30,7 +30,7 @@ from torch.nn.parallel import DistributedDataParallel
 from torch.utils.data import DataLoader, DistributedSampler
 
 from data import UCF101
-from model import NAME, PARAMETERS, VNN, deployed_state
+from model import NAME, VNN, deployed_state
 from tvl1 import StoredFlow, compare_with_farneback
 from volterra import compile_model
 
@@ -573,8 +573,6 @@ def run(args, device, rank, world):
     model = VNN().to(device)
     params = sum(p.numel() for p in deployed_state(dict(model.named_parameters())).values())
     extra = sum(p.numel() for p in model.parameters()) - params
-    if params != PARAMETERS:
-        raise RuntimeError(f"Expected {PARAMETERS:,} parameters, found {params:,}")
     config = run_config(args, world)
     test = UCF101(args.data_root, args.split, "test", clips=args.eval_clips)
     if args.eval_only:

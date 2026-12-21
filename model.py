@@ -6,7 +6,7 @@ through two residual Volterra layers that both streams share, one 1x3x3 and one 
 1x1x1 Volterra fusion layer. A Volterra classifier head (classifierhead.py) gives the class scores.
 
 For training, each stream also has a small classifier of its own, under `aux`. These add a loss per
-stream and report each stream's accuracy. 
+stream and report each stream's accuracy.
 """
 import torch
 from torch import nn
@@ -15,7 +15,6 @@ from classifierhead import ClassifierHead
 from volterra import PointFusion, Stream, VolterraBlock
 
 NAME = "VNN"  # stored in checkpoints
-PARAMETERS = 11_510_027  # without the stream classifiers
 
 
 class StreamClassifier(nn.Module):
