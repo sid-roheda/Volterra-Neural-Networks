@@ -7,11 +7,14 @@ optical flow on UCF-101 **from scratch**, without pretraining on ImageNet or Kin
 
 ## Results
 
-UCF-101 split 1, 3,783 test videos, TV-L1 optical flow, one training run (seed 42), weights after 200 epochs.
+UCF-101, TV-L1 optical flow, one training run per split, weights after 200 epochs.
 
-| Top-1, 5 clips | Top-1, 1 clip | RGB stream alone | Flow stream alone |
-|---|---|---|---|
-| 87.8 | 85.0 | 71.3 | 82.1 |
+| Split | Test videos | Top-1, 5 clips | Top-1, 1 clip | RGB stream alone | Flow stream alone |
+|---|---|---|---|---|---|
+| 1 | 3,783 | 87.8 | 85.0 | 71.3 | 82.1 |
+| 2 | 3,734 | 87.5 | 84.3 | 71.3 | 85.1 |
+| 3 | 3,696 | 88.2 | 84.9 | 73.3 | 84.8 |
+| Mean | | 87.8 | 84.7 | 72.0 | 84.0 |
 
 These are the official results, and the training and testing commands below reproduce them. The
 single-stream numbers come from a small classifier that each stream has during training only.
